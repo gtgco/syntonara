@@ -96,5 +96,5 @@ the release notes.
 
 ## Contact
 
-Questions about this policy can be sent to the developer contact email shown on
-the Syntonara listing on Google Play.
+Questions about this policy can be sent to
+[noreply-syntonara.app@gtgcollc.com](mailto:noreply-syntonara.app@gtgcollc.com).
